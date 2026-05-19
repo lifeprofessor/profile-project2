@@ -1,14 +1,14 @@
 export const profile = {
-  name: "임성민(林聖民)",
-  role: "인생교수의 AI 연구소 대표 · 컴퓨터공학박사",
-  eyebrow: "👨🏻‍🏫 인생교수",
+  name: "이주현(Juhyun Lee)",
+  role: "신입 백엔드 개발자 (Junior Backend Developer)",
+  eyebrow: "💻 준비된 백엔드 인재",
   description:
-    "누군가의 인생길에 빛이 되어, 배움으로 희망을 만드는 교육자",
-  organization: "인생교수의 AI 연구소",
-  degree: "컴퓨터공학박사, AI 전공",
-  focus: "AI · IT 전문 교육 · 튜터링 · 특강",
+    "꾸준히 학습하고 실습으로 검증해온, 문제를 스스로 정의하고 해결할 줄 아는 백엔드 개발자입니다.",
+  organization: "배재대학교 컴퓨터공학과",
+  degree: "학사 (예정), 컴퓨터공학 전공",
+  focus: "Node.js · Express · MySQL · RESTful API",
   links: {
-    email: "mailto:lifeprof@naver.com",
-    career: "#career"
+    email: "mailto:juhyun.dev@gmail.com",
+    career: "#projects"
   }
 } as const;
